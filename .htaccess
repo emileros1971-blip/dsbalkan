@@ -5,5 +5,9 @@ RewriteRule ^profesionalno-ciscenje-stanova/?$ /usluge/ciscenje-stanova/ [R=301,
 RewriteRule ^ciscenje-i-odrzavanje-poslovnih-prostora/?$ /usluge/ciscenje-kancelarija/ [R=301,L]
 RewriteRule ^ciscenje-stambenih-zgrada/?$ /usluge/odrzavanje-zgrada/ [R=301,L]
 RewriteRule ^kontakt/?$ / [R=301,L]
+RewriteCond %{QUERY_STRING} !^$
+RewriteRule ^nase-usluge/?$ /?%{QUERY_STRING}#usluge [R=301,L,NE]
+RewriteCond %{QUERY_STRING} !^$
+RewriteRule ^o-nama/?$ /?%{QUERY_STRING}#onama [R=301,L,NE]
 RewriteRule ^nase-usluge/?$ /#usluge [R=301,L,NE]
 RewriteRule ^o-nama/?$ /#onama [R=301,L,NE]
